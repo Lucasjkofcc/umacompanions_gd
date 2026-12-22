@@ -1,0 +1,45 @@
+{
+	"geode": "6.1.0",
+	"gd": { "win": "2.2091" },
+	"id": "lucas.umacompanions",
+	"name": "Uma Companions",
+	"version": "v1.3.0",
+	"developer": "Lucas",
+	"description": "Troca o cubo por Umamusume, com historia e companheiras opcionais",
+	"resources": {
+		"files": ["resources/umas/*.png", "resources/umas/*.json"]
+	},
+	"settings": {
+		"jogar-titulo": { "type": "title", "name": "Jogar como" },
+		"altura": {
+			"type": "float", "name": "Altura da Uma", "default": 42.0, "min": 24.0, "max": 70.0,
+			"description": "Altura no jogo. O cubo tem 30. **So muda o visual**: a hitbox continua a do cubo.",
+			"control": { "slider": true, "slider-step": 1.0 }
+		},
+		"veiculos": {
+			"type": "bool", "name": "Uma nos outros modos", "default": true,
+			"description": "Ligado: a Uma tambem aparece na nave, UFO, bola, onda, robo, aranha e swing. Desligado: so troca o cubo."
+		},
+		"hitbox-guia": {
+			"type": "bool", "name": "Mostrar cubo por baixo", "default": false,
+			"description": "Mantem o cubo visivel atras da Uma, para ver a hitbox de verdade."
+		},
+		"comp-titulo": { "type": "title", "name": "Companheiras" },
+		"seguir": {
+			"type": "bool", "name": "Companheiras seguem voce", "default": false,
+			"description": "Ligado: as companheiras marcadas abaixo correm atras de voce. Desligado: so a sua Uma aparece."
+		},
+		"comp-urara": { "type": "bool", "name": "Haru Urara", "default": true },
+		"comp-tachyon": { "type": "bool", "name": "Agnes Tachyon", "default": true },
+		"comp-cafe": { "type": "bool", "name": "Manhattan Cafe", "default": true },
+		"falas": {
+			"type": "bool", "name": "Falas", "default": true,
+			"description": "Quando seguem voce, elas comentam mortes, recordes e vitorias."
+		},
+		"hist-titulo": { "type": "title", "name": "Historia" },
+		"avisos": {
+			"type": "bool", "name": "Avisar historia nova", "default": true,
+			"description": "Mostra um aviso quando um capitulo ou memoria e liberado."
+		}
+	}
+}

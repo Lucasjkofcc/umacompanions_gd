@@ -1,0 +1,795 @@
+[
+ {
+  "id": "teio",
+  "name": "Tokai Teio",
+  "cell": 64,
+  "cols": 8,
+  "base": 0,
+  "height": 47,
+  "pixel": true,
+  "states": {
+   "idle": {
+    "start": 0,
+    "count": 4,
+    "cx": 29.5,
+    "cy": 23.5
+   },
+   "run": {
+    "start": 4,
+    "count": 6,
+    "cx": 30.0,
+    "cy": 21.5
+   },
+   "jump": {
+    "start": 10,
+    "count": 1,
+    "cx": 30.0,
+    "cy": 31.5
+   },
+   "peak": {
+    "start": 11,
+    "count": 1,
+    "cx": 28.5,
+    "cy": 27.0
+   },
+   "fall": {
+    "start": 12,
+    "count": 1,
+    "cx": 32.0,
+    "cy": 24.0
+   },
+   "spin": {
+    "start": 13,
+    "count": 3,
+    "cx": 29.0,
+    "cy": 25.5
+   },
+   "ball": {
+    "start": 16,
+    "count": 3,
+    "cx": 33.0,
+    "cy": 32.0
+   },
+   "dash": {
+    "start": 19,
+    "count": 7,
+    "cx": 34.0,
+    "cy": 20.5
+   },
+   "sit": {
+    "start": 26,
+    "count": 1,
+    "cx": 32.0,
+    "cy": 16.5
+   },
+   "hurt": {
+    "start": 27,
+    "count": 2,
+    "cx": 32.0,
+    "cy": 26.0
+   },
+   "death": {
+    "start": 29,
+    "count": 7,
+    "cx": 29.0,
+    "cy": 23.0
+   },
+   "cheer": {
+    "start": 36,
+    "count": 3,
+    "cx": 31.5,
+    "cy": 27.0
+   }
+  }
+ },
+ {
+  "id": "spe",
+  "name": "Special Week",
+  "cell": 64,
+  "cols": 8,
+  "base": 0,
+  "height": 49,
+  "pixel": true,
+  "states": {
+   "idle": {
+    "start": 0,
+    "count": 4,
+    "cx": 31.0,
+    "cy": 24.5
+   },
+   "run": {
+    "start": 4,
+    "count": 6,
+    "cx": 32.5,
+    "cy": 23.0
+   },
+   "jump": {
+    "start": 10,
+    "count": 1,
+    "cx": 34.5,
+    "cy": 31.0
+   },
+   "peak": {
+    "start": 11,
+    "count": 1,
+    "cx": 34.5,
+    "cy": 24.5
+   },
+   "fall": {
+    "start": 12,
+    "count": 1,
+    "cx": 36.0,
+    "cy": 22.0
+   },
+   "spin": {
+    "start": 13,
+    "count": 3,
+    "cx": 32.5,
+    "cy": 25.5
+   },
+   "ball": {
+    "start": 16,
+    "count": 3,
+    "cx": 31.5,
+    "cy": 31.5
+   },
+   "dash": {
+    "start": 19,
+    "count": 7,
+    "cx": 34.0,
+    "cy": 19.0
+   },
+   "sit": {
+    "start": 26,
+    "count": 1,
+    "cx": 32.5,
+    "cy": 18.0
+   },
+   "hurt": {
+    "start": 27,
+    "count": 2,
+    "cx": 35.0,
+    "cy": 22.5
+   },
+   "death": {
+    "start": 29,
+    "count": 7,
+    "cx": 34.5,
+    "cy": 21.0
+   },
+   "cheer": {
+    "start": 36,
+    "count": 3,
+    "cx": 35.0,
+    "cy": 28.0
+   }
+  }
+ },
+ {
+  "id": "suzuka",
+  "name": "Silence Suzuka",
+  "cell": 64,
+  "cols": 8,
+  "base": 0,
+  "height": 49,
+  "pixel": true,
+  "states": {
+   "idle": {
+    "start": 0,
+    "count": 4,
+    "cx": 31.0,
+    "cy": 24.0
+   },
+   "run": {
+    "start": 4,
+    "count": 6,
+    "cx": 30.5,
+    "cy": 23.0
+   },
+   "jump": {
+    "start": 10,
+    "count": 1,
+    "cx": 34.5,
+    "cy": 31.5
+   },
+   "peak": {
+    "start": 11,
+    "count": 1,
+    "cx": 35.5,
+    "cy": 25.0
+   },
+   "fall": {
+    "start": 12,
+    "count": 1,
+    "cx": 35.5,
+    "cy": 22.0
+   },
+   "spin": {
+    "start": 13,
+    "count": 3,
+    "cx": 31.5,
+    "cy": 25.5
+   },
+   "ball": {
+    "start": 16,
+    "count": 3,
+    "cx": 32.0,
+    "cy": 31.5
+   },
+   "dash": {
+    "start": 19,
+    "count": 7,
+    "cx": 34.0,
+    "cy": 19.5
+   },
+   "sit": {
+    "start": 26,
+    "count": 1,
+    "cx": 32.5,
+    "cy": 17.5
+   },
+   "hurt": {
+    "start": 27,
+    "count": 2,
+    "cx": 33.5,
+    "cy": 31.0
+   },
+   "death": {
+    "start": 29,
+    "count": 7,
+    "cx": 35.0,
+    "cy": 21.0
+   },
+   "cheer": {
+    "start": 36,
+    "count": 3,
+    "cx": 35.0,
+    "cy": 26.0
+   }
+  }
+ },
+ {
+  "id": "mcqueen",
+  "name": "Mejiro McQueen",
+  "cell": 64,
+  "cols": 8,
+  "base": 0,
+  "height": 50,
+  "pixel": true,
+  "states": {
+   "idle": {
+    "start": 0,
+    "count": 4,
+    "cx": 30.5,
+    "cy": 25.0
+   },
+   "run": {
+    "start": 4,
+    "count": 6,
+    "cx": 31.5,
+    "cy": 23.5
+   },
+   "jump": {
+    "start": 10,
+    "count": 1,
+    "cx": 34.0,
+    "cy": 31.5
+   },
+   "peak": {
+    "start": 11,
+    "count": 1,
+    "cx": 34.0,
+    "cy": 26.0
+   },
+   "fall": {
+    "start": 12,
+    "count": 1,
+    "cx": 37.0,
+    "cy": 22.5
+   },
+   "spin": {
+    "start": 13,
+    "count": 3,
+    "cx": 31.0,
+    "cy": 24.5
+   },
+   "ball": {
+    "start": 16,
+    "count": 3,
+    "cx": 31.5,
+    "cy": 31.5
+   },
+   "dash": {
+    "start": 19,
+    "count": 7,
+    "cx": 34.0,
+    "cy": 18.5
+   },
+   "sit": {
+    "start": 26,
+    "count": 1,
+    "cx": 33.5,
+    "cy": 17.5
+   },
+   "hurt": {
+    "start": 27,
+    "count": 2,
+    "cx": 32.5,
+    "cy": 31.5
+   },
+   "death": {
+    "start": 29,
+    "count": 7,
+    "cx": 33.5,
+    "cy": 21.0
+   },
+   "cheer": {
+    "start": 36,
+    "count": 3,
+    "cx": 34.5,
+    "cy": 27.0
+   }
+  }
+ },
+ {
+  "id": "oguri",
+  "name": "Oguri Cap",
+  "cell": 64,
+  "cols": 8,
+  "base": 0,
+  "height": 53,
+  "pixel": true,
+  "states": {
+   "idle": {
+    "start": 0,
+    "count": 4,
+    "cx": 31.5,
+    "cy": 26.5
+   },
+   "run": {
+    "start": 4,
+    "count": 6,
+    "cx": 30.0,
+    "cy": 25.0
+   },
+   "jump": {
+    "start": 10,
+    "count": 1,
+    "cx": 33.0,
+    "cy": 33.5
+   },
+   "peak": {
+    "start": 11,
+    "count": 1,
+    "cx": 33.0,
+    "cy": 29.5
+   },
+   "fall": {
+    "start": 12,
+    "count": 1,
+    "cx": 34.5,
+    "cy": 25.0
+   },
+   "spin": {
+    "start": 13,
+    "count": 3,
+    "cx": 30.0,
+    "cy": 28.5
+   },
+   "ball": {
+    "start": 16,
+    "count": 3,
+    "cx": 31.5,
+    "cy": 32.5
+   },
+   "dash": {
+    "start": 19,
+    "count": 7,
+    "cx": 32.0,
+    "cy": 20.0
+   },
+   "sit": {
+    "start": 26,
+    "count": 1,
+    "cx": 33.0,
+    "cy": 18.5
+   },
+   "hurt": {
+    "start": 27,
+    "count": 2,
+    "cx": 32.0,
+    "cy": 34.5
+   },
+   "death": {
+    "start": 29,
+    "count": 7,
+    "cx": 31.0,
+    "cy": 24.5
+   },
+   "cheer": {
+    "start": 36,
+    "count": 3,
+    "cx": 32.0,
+    "cy": 31.0
+   }
+  }
+ },
+ {
+  "id": "golshi",
+  "name": "Gold Ship",
+  "cell": 64,
+  "cols": 8,
+  "base": 0,
+  "height": 51,
+  "pixel": true,
+  "states": {
+   "idle": {
+    "start": 0,
+    "count": 4,
+    "cx": 31.0,
+    "cy": 25.5
+   },
+   "run": {
+    "start": 4,
+    "count": 6,
+    "cx": 29.0,
+    "cy": 23.5
+   },
+   "jump": {
+    "start": 10,
+    "count": 1,
+    "cx": 33.0,
+    "cy": 33.0
+   },
+   "peak": {
+    "start": 11,
+    "count": 1,
+    "cx": 32.5,
+    "cy": 26.5
+   },
+   "fall": {
+    "start": 12,
+    "count": 1,
+    "cx": 35.5,
+    "cy": 23.0
+   },
+   "spin": {
+    "start": 13,
+    "count": 3,
+    "cx": 32.5,
+    "cy": 24.5
+   },
+   "ball": {
+    "start": 16,
+    "count": 3,
+    "cx": 31.5,
+    "cy": 32.0
+   },
+   "dash": {
+    "start": 19,
+    "count": 7,
+    "cx": 34.5,
+    "cy": 20.5
+   },
+   "sit": {
+    "start": 26,
+    "count": 1,
+    "cx": 32.0,
+    "cy": 18.0
+   },
+   "hurt": {
+    "start": 27,
+    "count": 2,
+    "cx": 29.0,
+    "cy": 26.0
+   },
+   "death": {
+    "start": 29,
+    "count": 7,
+    "cx": 32.5,
+    "cy": 26.5
+   },
+   "cheer": {
+    "start": 36,
+    "count": 3,
+    "cx": 33.0,
+    "cy": 29.0
+   }
+  }
+ },
+ {
+  "id": "kitasan",
+  "name": "Kitasan Black",
+  "cell": 64,
+  "cols": 8,
+  "base": 0,
+  "height": 52,
+  "pixel": true,
+  "states": {
+   "idle": {
+    "start": 0,
+    "count": 4,
+    "cx": 30.5,
+    "cy": 26.0
+   },
+   "run": {
+    "start": 4,
+    "count": 6,
+    "cx": 31.0,
+    "cy": 24.0
+   },
+   "jump": {
+    "start": 10,
+    "count": 1,
+    "cx": 33.0,
+    "cy": 34.5
+   },
+   "peak": {
+    "start": 11,
+    "count": 1,
+    "cx": 33.5,
+    "cy": 29.0
+   },
+   "fall": {
+    "start": 12,
+    "count": 1,
+    "cx": 37.5,
+    "cy": 25.0
+   },
+   "spin": {
+    "start": 13,
+    "count": 3,
+    "cx": 32.5,
+    "cy": 26.5
+   },
+   "ball": {
+    "start": 16,
+    "count": 3,
+    "cx": 32.5,
+    "cy": 33.0
+   },
+   "dash": {
+    "start": 19,
+    "count": 7,
+    "cx": 35.0,
+    "cy": 20.0
+   },
+   "sit": {
+    "start": 26,
+    "count": 1,
+    "cx": 33.5,
+    "cy": 19.0
+   },
+   "hurt": {
+    "start": 27,
+    "count": 2,
+    "cx": 27.0,
+    "cy": 27.5
+   },
+   "death": {
+    "start": 29,
+    "count": 7,
+    "cx": 33.5,
+    "cy": 23.5
+   },
+   "cheer": {
+    "start": 36,
+    "count": 3,
+    "cx": 33.0,
+    "cy": 30.0
+   }
+  }
+ },
+ {
+  "id": "tachyon",
+  "name": "Agnes Tachyon",
+  "cell": 64,
+  "cols": 8,
+  "base": 0,
+  "height": 50,
+  "pixel": true,
+  "states": {
+   "idle": {
+    "start": 0,
+    "count": 4,
+    "cx": 31.5,
+    "cy": 25.0
+   },
+   "run": {
+    "start": 4,
+    "count": 6,
+    "cx": 30.0,
+    "cy": 23.5
+   },
+   "jump": {
+    "start": 10,
+    "count": 1,
+    "cx": 33.0,
+    "cy": 33.5
+   },
+   "peak": {
+    "start": 11,
+    "count": 1,
+    "cx": 33.0,
+    "cy": 28.0
+   },
+   "fall": {
+    "start": 12,
+    "count": 1,
+    "cx": 36.0,
+    "cy": 22.5
+   },
+   "spin": {
+    "start": 13,
+    "count": 3,
+    "cx": 32.5,
+    "cy": 26.0
+   },
+   "ball": {
+    "start": 16,
+    "count": 3,
+    "cx": 32.0,
+    "cy": 31.0
+   },
+   "dash": {
+    "start": 19,
+    "count": 7,
+    "cx": 34.5,
+    "cy": 20.0
+   },
+   "sit": {
+    "start": 26,
+    "count": 1,
+    "cx": 32.5,
+    "cy": 18.5
+   },
+   "hurt": {
+    "start": 27,
+    "count": 2,
+    "cx": 33.0,
+    "cy": 33.0
+   },
+   "death": {
+    "start": 29,
+    "count": 7,
+    "cx": 33.0,
+    "cy": 22.0
+   },
+   "cheer": {
+    "start": 36,
+    "count": 3,
+    "cx": 33.5,
+    "cy": 29.0
+   }
+  }
+ },
+ {
+  "id": "cafe",
+  "name": "Manhattan Cafe",
+  "cell": 64,
+  "cols": 8,
+  "base": 0,
+  "height": 51,
+  "pixel": true,
+  "states": {
+   "idle": {
+    "start": 0,
+    "count": 4,
+    "cx": 30.5,
+    "cy": 25.5
+   },
+   "run": {
+    "start": 4,
+    "count": 6,
+    "cx": 29.0,
+    "cy": 25.0
+   },
+   "jump": {
+    "start": 10,
+    "count": 1,
+    "cx": 32.5,
+    "cy": 35.0
+   },
+   "peak": {
+    "start": 11,
+    "count": 1,
+    "cx": 31.5,
+    "cy": 29.5
+   },
+   "fall": {
+    "start": 12,
+    "count": 1,
+    "cx": 34.5,
+    "cy": 23.0
+   },
+   "spin": {
+    "start": 13,
+    "count": 3,
+    "cx": 28.0,
+    "cy": 27.0
+   },
+   "ball": {
+    "start": 16,
+    "count": 3,
+    "cx": 31.5,
+    "cy": 31.0
+   },
+   "dash": {
+    "start": 19,
+    "count": 7,
+    "cx": 34.5,
+    "cy": 21.0
+   },
+   "sit": {
+    "start": 26,
+    "count": 1,
+    "cx": 31.5,
+    "cy": 19.0
+   },
+   "hurt": {
+    "start": 27,
+    "count": 2,
+    "cx": 31.5,
+    "cy": 34.0
+   },
+   "death": {
+    "start": 29,
+    "count": 7,
+    "cx": 32.0,
+    "cy": 23.0
+   },
+   "cheer": {
+    "start": 36,
+    "count": 3,
+    "cx": 33.5,
+    "cy": 29.5
+   }
+  }
+ },
+ {
+  "id": "urara",
+  "name": "Haru Urara",
+  "cell": 64,
+  "cols": 8,
+  "base": 0,
+  "height": 46,
+  "pixel": true,
+  "states": {
+   "idle": {
+    "start": 0,
+    "count": 1,
+    "cx": 39.0,
+    "cy": 23.0
+   },
+   "run": {
+    "start": 1,
+    "count": 6,
+    "cx": 39.0,
+    "cy": 23.0
+   }
+  }
+ },
+ {
+  "id": "rice",
+  "name": "Rice Shower",
+  "cell": 64,
+  "cols": 8,
+  "base": 0,
+  "height": 51,
+  "pixel": true,
+  "states": {
+   "idle": {
+    "start": 0,
+    "count": 2,
+    "cx": 32.5,
+    "cy": 25.0
+   },
+   "run": {
+    "start": 2,
+    "count": 2,
+    "cx": 32.5,
+    "cy": 25.0
+   }
+  }
+ }
+]
